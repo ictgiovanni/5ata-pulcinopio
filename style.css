@@ -66,6 +66,10 @@ h2{font-size:30px;margin:0 0 6px}
 .stato.fatto{background:#DDF3EC;color:#137457}
 .stato.corso{background:#FDF0D8;color:#8A5A07}
 
+/* ===== ARCHITETTURA HARDWARE: schema a fianco del progetto ===== */
+.progetto .schema{display:block;background:#FFFFFF;padding:14px}
+.progetto .schema img{display:block;width:100%;height:auto}
+
 .diario{border-left:3px solid var(--linea);padding-left:22px;display:grid;gap:18px}
 .voce{position:relative}
 .voce::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--accento)}
