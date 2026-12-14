@@ -23,6 +23,10 @@ nav img{height:40px}
 nav .nome{color:var(--bianco);font-weight:700;font-size:17px;margin-right:auto}
 nav a{color:#C9D2E6;text-decoration:none;font-size:15px;padding:6px 4px;border-bottom:2px solid transparent}
 nav a:hover{color:var(--bianco);border-bottom-color:var(--accento)}
+/* bottone per tornare a www.ata-lucarelli.it (sul telefono resta solo la freccia) */
+nav a.indietro{display:inline-block;flex-shrink:0;background:var(--accento);color:var(--su-accento);font-weight:700;font-size:14px;padding:8px 14px;border:0;border-radius:6px}
+nav a.indietro:hover{filter:brightness(1.12)}
+@media (max-width:760px){nav a.indietro span{display:none}}
 
 header{background:radial-gradient(circle at 78% 40%,#1D2A6B 0,var(--notte) 55%);color:var(--bianco)}
 header .wrap{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:32px;padding-top:56px;padding-bottom:56px}
